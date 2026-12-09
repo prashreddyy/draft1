@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chi. La. Sow. Korru Jyothsna &amp; Chi. Govindu Prashanth Reddy | Wedding Invitation</title>
+  <meta name="description" content="Srirasthu • Shubhamasthu • Avighnamasthu. Korru Family cordially invites you to celebrate the wedding of Chi. La. Sow. Korru Jyothsna & Chi. Govindu Prashanth Reddy on 17 & 18 December 2026." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond, Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pearl: '#FAF8F5',
+            linen: '#F3EFE8',
+            forest: '#1E2623',
+            forestSoft: '#3A4641',
+            champagne: '#C59B52',
+            goldRoyal: '#9A7234',
+            goldDeep: '#78541E',
+            goldLine: '#DFCDAE',
+            slateMuted: '#5C635F',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            glass: '0 20px 50px -20px rgba(30, 38, 35, 0.08)',
+            crest: '0 16px 36px -10px rgba(154, 114, 52, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Modern Luxury Alabaster & Pearl Base */
+    html, body {
+      background-color: #FAF8F5;
+      color: #1E2623;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Unified Brushed Royal Antique Gold Metallic Gradient for BOTH Bride & Groom */
+    .royal-gold-gradient {
+      color: #9A7234;
+      background: linear-gradient(135deg, #78541E 0%, #9A7234 38%, #C59B52 55%, #8A6327 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    /* Frosted Glassmorphic Editorial Cards */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(223, 205, 174, 0.85);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.35s ease;
+    }
+    .glass-card:hover {
+      transform: translateY(-3px);
+      border-color: #C59B52;
+      box-shadow: 0 24px 54px -20px rgba(154, 114, 52, 0.16);
+    }
+
+    /* Strictly Single-Line Responsive Parents' Names Fitted Inside Card Borders */
+    .parents-single-line {
+      white-space: nowrap;
+      font-size: clamp(0.72rem, 2.6vw, 1.05rem);
+      letter-spacing: 0.01em;
+      max-width: 100%;
+    }
+
+    /* Non-Overlapping Smooth IntersectionObserver Reveals */
+    .reveal-block {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal-block.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .delay-100 { transition-delay: 0.1s; }
+    .delay-200 { transition-delay: 0.2s; }
+    .delay-300 { transition-delay: 0.3s; }
+
+    /* Modern Architectural Dual-Door Opening Curtain */
+    #architectural-curtain {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .door-panel {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      background: linear-gradient(180deg, #FAF8F5 0%, #F2ECE1 100%);
+      transition: transform 1.15s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+      z-index: 1;
+    }
+    .door-left {
+      left: 0;
+      border-right: 1px solid #DFCDAE;
+      box-shadow: 8px 0 32px rgba(30, 38, 35, 0.06);
+    }
+    .door-right {
+      right: 0;
+      border-left: 1px solid #DFCDAE;
+      box-shadow: -8px 0 32px rgba(30, 38, 35, 0.06);
+    }
+    #architectural-curtain.is-opening .door-left {
+      transform: translateX(-100%);
+    }
+    #architectural-curtain.is-opening .door-right {
+      transform: translateX(100%);
+    }
+    .curtain-content {
+      position: relative;
+      z-index: 2;
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+    #architectural-curtain.is-opening .curtain-content {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+
+    /* Concentric Rotating Architectural Ring Animations */
+    @keyframes spinClockwise {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCounterClockwise {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    .ring-cw {
+      animation: spinClockwise 44s linear infinite;
+      transform-origin: center;
+    }
+    .ring-ccw {
+      animation: spinCounterClockwise 32s linear infinite;
+      transform-origin: center;
+    }
+
+    /* Subtle Pulse Halo on Opening Monogram Crest */
+    @keyframes crestGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(197, 155, 82, 0.34); }
+      50% { box-shadow: 0 0 0 16px rgba(197, 155, 82, 0); }
+    }
+    .crest-glow {
+      animation: crestGlow 2.8s infinite ease-in-out;
+    }
+
+    /* Music Visualizer Equalizer Bars */
+    @keyframes barWave {
+      0%, 100% { transform: scaleY(0.28); }
+      50% { transform: scaleY(1); }
+    }
+    .viz-bar {
+      transform-origin: bottom;
+      transition: transform 0.25s ease;
+    }
+    .is-playing .viz-1 { animation: barWave 0.8s infinite ease-in-out; }
+    .is-playing .viz-2 { animation: barWave 0.58s infinite ease-in-out 0.16s; }
+    .is-playing .viz-3 { animation: barWave 0.74s infinite ease-in-out 0.32s; }
+    .is-playing .viz-4 { animation: barWave 0.64s infinite ease-in-out 0.12s; }
+
+    /* Magnetic Button Micro-Interaction */
+    .btn-modern {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                  background-color 0.3s ease,
+                  border-color 0.3s ease,
+                  color 0.3s ease,
+                  box-shadow 0.3s ease;
+    }
+    .btn-modern:hover {
+      transform: translateY(-1.5px);
+    }
+    .btn-modern:active {
+      transform: translateY(0) scale(0.98);
+    }
+  </style>
+</head>
+<body class="font-sans text-forest selection:bg-champagne/20 selection:text-forest">
+
+  <!-- =========================================================
+       AMBIENT FLOATING GOLDEN BOKEH CANVAS (z-0, pointer-events-none)
+  ========================================================== -->
+  <canvas id="bokeh-canvas" class="fixed inset-0 z-0 pointer-events-none w-full h-full opacity-75"></canvas>
+
+  <!-- =========================================================
+       1. ARCHITECTURAL DUAL-DOOR OPENING CURTAIN (z-50)
+          - NO full couple names, NO bride family lines (zero repetition)
+  ========================================================== -->
+  <div id="architectural-curtain" role="button" tabindex="0" aria-label="Tap to open wedding invitation">
+    <div class="door-panel door-left"></div>
+    <div class="door-panel door-right"></div>
+
+    <!-- Sleek Architectural Thin-Line Arch Frame -->
+    <div class="pointer-events-none fixed inset-4 sm:inset-8 rounded-t-[140px] sm:rounded-t-[220px] rounded-b-3xl border border-goldLine/80 z-[2]"></div>
+
+    <div class="curtain-content max-w-md mx-auto px-6 text-center flex flex-col items-center">
+      <p class="text-[11px] sm:text-xs uppercase tracking-[0.3em] text-forestSoft font-semibold">
+        Srirasthu • Shubhamasthu • Avighnamasthu
+      </p>
+
+      <!-- Minimalist Modern Gold Monogram Crest ("J & P") -->
+      <button type="button" id="open-curtain-btn" class="mt-9 group flex flex-col items-center focus:outline-none">
+        <div class="relative w-32 h-32 sm:w-36 sm:h-36 flex items-center justify-center">
+          <!-- Outer Rotating Geometric Ring -->
+          <svg class="ring-cw absolute inset-0 w-full h-full text-champagne" viewBox="0 0 140 140" fill="none" stroke="currentColor" stroke-width="1">
+            <circle cx="70" cy="70" r="64" stroke-dasharray="2 4" />
+            <circle cx="70" cy="70" r="56" stroke-opacity="0.45" />
+            <polygon points="70,3 73,10 70,13 67,10" fill="#9A7234" stroke="none" />
+            <polygon points="70,137 73,130 70,127 67,130" fill="#9A7234" stroke="none" />
+            <polygon points="3,70 10,67 13,70 10,73" fill="#9A7234" stroke="none" />
+            <polygon points="137,70 130,67 127,70 130,73" fill="#9A7234" stroke="none" />
+          </svg>
+
+          <!-- Center Brushed Gold Emblem -->
+          <div class="crest-glow w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-br from-champagne via-goldRoyal to-goldDeep p-1 shadow-crest transition-transform duration-300 group-hover:scale-105 group-active:scale-95">
+            <div class="w-full h-full rounded-full border border-pearl/75 flex flex-col items-center justify-center text-pearl">
+              <span class="font-serif text-3xl sm:text-4xl font-semibold tracking-wider">J &amp; P</span>
+            </div>
+          </div>
+        </div>
+
+        <span class="mt-8 inline-flex items-center gap-2.5 rounded-full bg-white/90 backdrop-blur-md border border-goldLine px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-forest shadow-sm transition-colors duration-300 group-hover:bg-forest group-hover:text-pearl group-hover:border-forest">
+          <span>Tap to Open Invitation</span>
+          <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </span>
+      </button>
+
+      <p class="mt-4 text-[11px] text-slateMuted tracking-wide">
+        Tap anywhere to open with ambient wedding music
+      </p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MAIN VERTICAL EDITORIAL DOCUMENT (STRICT NON-OVERLAPPING FLOW)
+  ========================================================== -->
+  <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-8">
+
+    <!-- =======================================================
+         2. HERO SECTION (EXCLUSIVE TO COUPLE, ZERO BRIDE FAMILY LINES, ZERO PHOTOS)
+    ======================================================== -->
+    <header id="hero" class="pt-14 pb-16 sm:pt-24 sm:pb-24 text-center flex flex-col items-center">
+      <!-- Sleek Architectural Arch Top Accent -->
+      <div class="reveal-block w-full max-w-2xl mx-auto rounded-t-[130px] sm:rounded-t-[200px] rounded-b-3xl border border-goldLine/80 bg-white/60 backdrop-blur-md px-5 py-12 sm:px-12 sm:py-16 shadow-glass">
+        <p class="text-[11px] sm:text-xs uppercase tracking-[0.3em] text-forestSoft font-semibold">
+          Srirasthu • Shubhamasthu • Avighnamasthu
+        </p>
+
+        <!-- Minimal Architectural Line Divider -->
+        <div class="my-5 flex items-center justify-center gap-3">
+          <span class="h-px w-10 sm:w-16 bg-goldLine"></span>
+          <span class="w-1.5 h-1.5 rotate-45 bg-goldRoyal"></span>
+          <span class="h-px w-10 sm:w-16 bg-goldLine"></span>
+        </div>
+
+        <p class="text-xs sm:text-sm uppercase tracking-[0.26em] text-slateMuted font-medium">
+          Together Forever • Save The Date
+        </p>
+
+        <!-- Full Couple Names Displayed ONCE in Unified Brushed Royal Antique Gold -->
+        <div class="reveal-block delay-100 my-8 sm:my-10 flex flex-col items-center">
+          <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight leading-[1.18]">
+            <span class="royal-gold-gradient">Chi. La. Sow. Korru Jyothsna</span>
+          </h1>
+
+          <div class="my-4 sm:my-5 flex items-center justify-center gap-4">
+            <span class="h-px w-12 sm:w-20 bg-goldLine"></span>
+            <span class="font-serif italic text-3xl sm:text-4xl text-goldRoyal">&amp;</span>
+            <span class="h-px w-12 sm:w-20 bg-goldLine"></span>
+          </div>
+
+          <h2 class="font-serif text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight leading-[1.18]">
+            <span class="royal-gold-gradient">Chi. Govindu Prashanth Reddy</span>
+          </h2>
+        </div>
+
+        <!-- Date & District Line -->
+        <div class="reveal-block delay-200 flex flex-col items-center">
+          <div class="w-40 sm:w-56 h-px bg-gradient-to-r from-transparent via-goldLine to-transparent mb-6"></div>
+
+          <p class="font-serif italic text-2xl sm:text-3xl text-forest">
+            17 &amp; 18 December 2026 • Annamayya District
+          </p>
+
+          <!-- Bespoke Modern Geometric-Botanical Gold Crest ("J & P") with Concentric Rotating Rings -->
+          <div class="mt-8 relative w-32 h-32 sm:w-36 sm:h-36 flex items-center justify-center">
+            <!-- Outer Clockwise Ring -->
+            <svg class="ring-cw absolute inset-0 w-full h-full text-champagne" viewBox="0 0 140 140" fill="none" stroke="currentColor" stroke-width="1">
+              <circle cx="70" cy="70" r="64" stroke-dasharray="3 4" />
+              <path d="M70 2L73 10L70 13L67 10Z" fill="#9A7234" stroke="none" />
+              <path d="M70 138L73 130L70 127L67 130Z" fill="#9A7234" stroke="none" />
+              <path d="M2 70L10 67L13 70L10 73Z" fill="#9A7234" stroke="none" />
+              <path d="M138 70L130 67L127 70L130 73Z" fill="#9A7234" stroke="none" />
+            </svg>
+            <!-- Inner Counter-Clockwise Botanical Geometric Ring -->
+            <svg class="ring-ccw absolute inset-2 w-[calc(100%-16px)] h-[calc(100%-16px)] text-forestSoft/45" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1">
+              <circle cx="60" cy="60" r="50" />
+              <rect x="25" y="25" width="70" height="70" rx="6" transform="rotate(45 60 60)" stroke="#DFCDAE" />
+            </svg>
+            <!-- Static Center Monogram -->
+            <div class="relative z-10 flex flex-col items-center justify-center">
+              <span class="font-serif text-2xl sm:text-3xl font-semibold tracking-wider text-goldDeep">J &amp; P</span>
+            </div>
+          </div>
+
+          <a href="#celebrations" class="btn-modern mt-8 inline-flex items-center gap-2.5 rounded-full bg-forest px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-pearl shadow-sm hover:bg-goldDeep">
+            <span>View Celebrations</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- =======================================================
+         3. LIVE COUNTDOWN TIMER (TO 18 DECEMBER 2026, 5:00 AM IST)
+    ======================================================== -->
+    <section aria-label="Sumuhurtham Countdown" class="reveal-block py-12 sm:py-16 border-y border-goldLine/80">
+      <div class="text-center mb-8">
+        <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-forestSoft font-semibold">
+          Counting Down To Sumuhurtham
+        </p>
+        <p class="font-serif italic text-xl sm:text-2xl text-slateMuted mt-1">
+          Friday, 18th December 2026 • 5:00 AM IST (Vruschika Lagnam)
+        </p>
+      </div>
+
+      <div class="grid grid-cols-4 gap-3 sm:gap-6 max-w-2xl mx-auto">
+        <div class="glass-card rounded-2xl py-5 px-2 sm:py-6 text-center shadow-glass">
+          <span id="cd-days" class="block font-serif text-3xl sm:text-5xl font-semibold text-forest">00</span>
+          <span class="mt-1.5 block text-[10px] sm:text-xs uppercase tracking-[0.22em] text-forestSoft font-medium">Days</span>
+        </div>
+
+        <div class="glass-card rounded-2xl py-5 px-2 sm:py-6 text-center shadow-glass">
+          <span id="cd-hours" class="block font-serif text-3xl sm:text-5xl font-semibold text-forest">00</span>
+          <span class="mt-1.5 block text-[10px] sm:text-xs uppercase tracking-[0.22em] text-forestSoft font-medium">Hours</span>
+        </div>
+
+        <div class="glass-card rounded-2xl py-5 px-2 sm:py-6 text-center shadow-glass">
+          <span id="cd-mins" class="block font-serif text-3xl sm:text-5xl font-semibold text-forest">00</span>
+          <span class="mt-1.5 block text-[10px] sm:text-xs uppercase tracking-[0.22em] text-forestSoft font-medium">Minutes</span>
+        </div>
+
+        <div class="glass-card rounded-2xl py-5 px-2 sm:py-6 text-center shadow-glass">
+          <span id="cd-secs" class="block font-serif text-3xl sm:text-5xl font-semibold text-goldRoyal">00</span>
+          <span class="mt-1.5 block text-[10px] sm:text-xs uppercase tracking-[0.22em] text-forestSoft font-medium">Seconds</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         4. COUPLE & FAMILIES SECTION (WIDE SINGLE-COLUMN CARDS, SINGLE-LINE PARENTS)
+    ======================================================== -->
+    <section id="couple" class="py-16 sm:py-24">
+      <div class="reveal-block text-center max-w-2xl mx-auto mb-12">
+        <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-forestSoft font-semibold">
+          Korru Family Wedding Invitation
+        </p>
+        <h3 class="font-serif text-3xl sm:text-5xl font-semibold text-forest mt-2">
+          The Bride &amp; Groom
+        </h3>
+        <div class="mt-3 flex items-center justify-center gap-3">
+          <span class="h-px w-12 bg-goldLine"></span>
+          <span class="w-1.5 h-1.5 rotate-45 bg-goldRoyal"></span>
+          <span class="h-px w-12 bg-goldLine"></span>
+        </div>
+        <p class="mt-4 font-serif italic text-xl sm:text-2xl text-slateMuted">
+          Together with their families, we solicit your gracious presence to bless the couple
+        </p>
+      </div>
+
+      <!-- Wide Single-Column Glassmorphic Cards (max-w-3xl) Guarantee Parents Stay on 1 Line Inside Borders -->
+      <div class="max-w-3xl mx-auto space-y-8">
+        <!-- Bride Card -->
+        <article class="reveal-block delay-100 glass-card rounded-3xl py-9 px-4 sm:py-11 sm:px-12 text-center shadow-glass overflow-hidden">
+          <span class="inline-block rounded-full bg-linen border border-goldLine/70 px-4 py-1 text-[10px] uppercase tracking-[0.24em] text-forestSoft font-semibold">
+            The Bride
+          </span>
+
+          <h4 class="mt-5 font-serif text-3xl sm:text-5xl font-semibold leading-snug">
+            <span class="royal-gold-gradient">Chi. La. Sow. Korru Jyothsna</span>
+          </h4>
+
+          <div class="my-5 w-20 h-px bg-goldLine mx-auto"></div>
+
+          <p class="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-slateMuted">
+            Only Daughter of
+          </p>
+          <div class="w-full flex justify-center mt-2">
+            <p class="parents-single-line font-semibold text-forest">
+              Smt. Korru Pushpalatha &amp; Sri. Korru Chidananda Reddy
+            </p>
+          </div>
+
+          <p class="mt-3 text-xs sm:text-sm text-forestSoft italic leading-relaxed">
+            (Purandlapalli, Chokkandlapalli, Ramasamudram Mandal, Annamayya Dt.)
+          </p>
+        </article>
+
+        <!-- Groom Card -->
+        <article class="reveal-block delay-200 glass-card rounded-3xl py-9 px-4 sm:py-11 sm:px-12 text-center shadow-glass overflow-hidden">
+          <span class="inline-block rounded-full bg-linen border border-goldLine/70 px-4 py-1 text-[10px] uppercase tracking-[0.24em] text-forestSoft font-semibold">
+            The Groom
+          </span>
+
+          <h4 class="mt-5 font-serif text-3xl sm:text-5xl font-semibold leading-snug">
+            <span class="royal-gold-gradient">Chi. Govindu Prashanth Reddy</span>
+          </h4>
+
+          <div class="my-5 w-20 h-px bg-goldLine mx-auto"></div>
+
+          <p class="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-slateMuted">
+            Elder Son of
+          </p>
+          <div class="w-full flex justify-center mt-2">
+            <p class="parents-single-line font-semibold text-forest">
+              Smt. G. Usha Rani &amp; Sri. G. Rajasekhar Reddy
+            </p>
+          </div>
+
+          <p class="mt-3 text-xs sm:text-sm text-slateMuted italic leading-relaxed">
+            (Gattukrindapalli, Sompalli, Mulakalacheruvu, Annamayya Dt.)
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         5. CELEBRATIONS TIMELINE CARDS
+    ======================================================== -->
+    <section id="celebrations" class="py-16 sm:py-24 border-t border-goldLine/80">
+      <div class="reveal-block text-center max-w-xl mx-auto mb-12">
+        <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-forestSoft font-semibold">
+          Wedding Itinerary
+        </p>
+        <h3 class="font-serif text-3xl sm:text-5xl font-semibold text-forest mt-2">
+          Celebrations
+        </h3>
+        <div class="mt-3 flex items-center justify-center gap-3">
+          <span class="h-px w-12 bg-goldLine"></span>
+          <span class="w-1.5 h-1.5 rotate-45 bg-goldRoyal"></span>
+          <span class="h-px w-12 bg-goldLine"></span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Event 1: Reception -->
+        <article class="reveal-block delay-100 glass-card rounded-3xl p-7 sm:p-10 shadow-glass flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-block rounded-full bg-linen border border-goldLine/70 px-4 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-forestSoft">
+                Evening Celebration
+              </span>
+              <span class="font-serif italic text-lg text-goldRoyal">01</span>
+            </div>
+
+            <h4 class="font-serif text-3xl sm:text-4xl font-semibold text-forest mt-4">
+              Reception
+            </h4>
+            <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+              An evening of warm blessings, dinner, and celebration with family, friends, and colleagues.
+            </p>
+
+            <div class="mt-6 pt-6 border-t border-goldLine/60 space-y-3.5 text-sm text-forest">
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-goldRoyal shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                <span class="font-medium">Thursday, 17th December 2026</span>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-goldRoyal shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>7:00 PM onwards</span>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-goldRoyal shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span>Gokul Kalyana Mandapam, Miniki Village, Ramasamudram Mandal, Annamayya Dt.</span>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" onclick="downloadCalendarEvent('reception')" class="btn-modern mt-8 w-full rounded-full border border-goldLine bg-pearl py-3.5 px-5 text-xs font-semibold uppercase tracking-[0.18em] text-forest hover:bg-forest hover:text-pearl hover:border-forest flex items-center justify-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 4v16m8-8H4" />
+            </svg>
+            <span>Add to Calendar (.ics)</span>
+          </button>
+        </article>
+
+        <!-- Event 2: Sumuhurtham -->
+        <article class="reveal-block delay-200 glass-card rounded-3xl p-7 sm:p-10 shadow-glass flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-block rounded-full bg-linen border border-goldLine/70 px-4 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-goldDeep">
+                Auspicious Wedding
+              </span>
+              <span class="font-serif italic text-lg text-goldRoyal">02</span>
+            </div>
+
+            <h4 class="font-serif text-3xl sm:text-4xl font-semibold text-forest mt-4">
+              Sumuhurtham
+            </h4>
+            <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+              Sacred Telugu wedding ceremony celebrated in <span class="font-medium text-forest">Vruschika Lagnam</span>.
+            </p>
+
+            <div class="mt-6 pt-6 border-t border-goldLine/60 space-y-3.5 text-sm text-forest">
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-goldRoyal shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                <span class="font-medium">Friday, 18th December 2026</span>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-goldRoyal shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>5:00 AM – 6:00 AM (Vruschika Lagnam)</span>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-goldRoyal shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span>Gokul Kalyana Mandapam, Miniki Village, Ramasamudram Mandal, Annamayya Dt.</span>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" onclick="downloadCalendarEvent('muhurtham')" class="btn-modern mt-8 w-full rounded-full bg-forest py-3.5 px-5 text-xs font-semibold uppercase tracking-[0.18em] text-pearl hover:bg-goldDeep flex items-center justify-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 4v16m8-8H4" />
+            </svg>
+            <span>Add to Calendar (.ics)</span>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         6. VENUE CARD
+    ======================================================== -->
+    <section id="venue" class="reveal-block py-16 sm:py-24 border-t border-goldLine/80">
+      <div class="glass-card rounded-3xl p-8 sm:p-12 text-center shadow-glass">
+        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-linen border border-goldLine text-goldRoyal mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </div>
+
+        <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-forestSoft font-semibold">
+          The Venue
+        </p>
+        <h3 class="font-serif text-3xl sm:text-5xl font-semibold text-forest mt-2">
+          Gokul Kalyana Mandapam
+        </h3>
+        <p class="mt-3 text-sm sm:text-base text-slateMuted max-w-md mx-auto leading-relaxed">
+          Miniki Village, Ramasamudram Mandal,<br />
+          Annamayya Dt.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 max-w-lg mx-auto">
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Gokul+Kalyana+Mandapam+Miniki+Village+Ramasamudram+Annamayya"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-modern w-full sm:w-auto flex-1 rounded-full bg-forest px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-pearl hover:bg-goldDeep flex items-center justify-center gap-2"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+            </svg>
+            <span>Open in Google Maps</span>
+          </a>
+
+          <button
+            type="button"
+            id="copy-address-btn"
+            class="btn-modern w-full sm:w-auto rounded-full border border-goldLine bg-pearl px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-forest hover:bg-linen flex items-center justify-center gap-2"
+          >
+            <svg class="w-4 h-4 text-goldRoyal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+            </svg>
+            <span>Copy Venue Address</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         7. INTERACTIVE RSVP & BLESSINGS WALL
+    ======================================================== -->
+    <section id="blessings" class="reveal-block py-16 sm:py-24 border-t border-goldLine/80">
+      <div class="glass-card rounded-3xl p-7 sm:p-12 shadow-glass">
+        <div class="text-center max-w-lg mx-auto">
+          <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-forestSoft font-semibold">
+            For Friends &amp; Colleagues
+          </p>
+          <h3 class="font-serif text-3xl sm:text-5xl font-semibold text-forest mt-2">
+            RSVP &amp; Blessings
+          </h3>
+          <p class="mt-3 text-sm text-slateMuted leading-relaxed">
+            Let us know if you will be joining us and leave a warm note for Chi. La. Sow. Korru Jyothsna &amp; Chi. Govindu Prashanth Reddy.
+          </p>
+        </div>
+
+        <form id="wish-form" class="mt-8 max-w-xl mx-auto space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="guest-name" class="block text-xs uppercase tracking-wider text-slateMuted mb-1.5">Your Name</label>
+              <input
+                id="guest-name"
+                type="text"
+                required
+                placeholder="e.g., Ananya Sharma"
+                class="w-full rounded-xl border border-goldLine bg-pearl px-4 py-3 text-sm text-forest placeholder:text-slateMuted/50 focus:border-goldRoyal focus:outline-none"
+              />
+            </div>
+
+            <div>
+              <label for="guest-attendance" class="block text-xs uppercase tracking-wider text-slateMuted mb-1.5">Attendance</label>
+              <select
+                id="guest-attendance"
+                class="w-full rounded-xl border border-goldLine bg-pearl px-4 py-3 text-sm text-forest focus:border-goldRoyal focus:outline-none"
+              >
+                <option value="Attending Both">Attending Both</option>
+                <option value="Attending Reception">Attending Reception</option>
+                <option value="Attending Muhurtham">Attending Muhurtham</option>
+                <option value="Sending Warm Wishes">Sending Warm Wishes</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="guest-message" class="block text-xs uppercase tracking-wider text-slateMuted mb-1.5">Your Blessing / Message</label>
+            <textarea
+              id="guest-message"
+              rows="3"
+              required
+              placeholder="Wishing you both a lifetime of love, laughter, and happiness!"
+              class="w-full rounded-xl border border-goldLine bg-pearl px-4 py-3 text-sm text-forest placeholder:text-slateMuted/50 focus:border-goldRoyal focus:outline-none"
+            ></textarea>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
+            <button
+              type="submit"
+              class="btn-modern w-full sm:w-auto rounded-full bg-goldDeep px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-pearl hover:bg-goldRoyal"
+            >
+              Send Blessing &amp; RSVP
+            </button>
+
+            <button
+              type="button"
+              id="copy-link-btn"
+              class="btn-modern w-full sm:w-auto rounded-full border border-goldLine bg-pearl px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-forest hover:bg-linen flex items-center justify-center gap-2"
+            >
+              <svg class="w-4 h-4 text-goldRoyal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+              </svg>
+              <span>Copy Link</span>
+            </button>
+
+            <button
+              type="button"
+              id="whatsapp-share-btn"
+              class="btn-modern w-full sm:w-auto rounded-full bg-forest px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-pearl hover:bg-forestSoft flex items-center justify-center gap-2"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+              </svg>
+              <span>Share on WhatsApp</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Cleanly Stacked Wishes Feed -->
+        <div id="wishes-list" class="mt-10 pt-8 border-t border-goldLine/60 grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         8. EDITORIAL FOOTER (BRIDE'S SIDE ONLY, NO GOVINDU PHONE NUMBERS)
+    ======================================================== -->
+    <footer class="reveal-block pt-12 pb-28 text-center border-t border-goldLine/80">
+      <p class="font-serif italic text-2xl sm:text-3xl text-forest">
+        “We eagerly await your gracious presence to bless the couple.”
+      </p>
+
+      <div class="mt-6">
+        <p class="text-[11px] sm:text-xs uppercase tracking-[0.26em] text-forestSoft font-semibold">
+          Warmly Invited by Korru Family, Relatives &amp; Friends
+        </p>
+        <div class="w-full flex justify-center mt-2">
+          <p class="parents-single-line font-semibold text-forest">
+            Smt. Korru Pushpalatha &amp; Sri. Korru Chidananda Reddy
+          </p>
+        </div>
+        <p class="mt-1 text-xs sm:text-sm text-slateMuted">
+          Purandlapalli, Chokkandlapalli, Ramasamudram Mandal, Annamayya Dt.
+        </p>
+      </div>
+
+      <div class="mt-8 flex items-center justify-center gap-3 flex-wrap">
+        <span class="h-px w-8 sm:w-12 bg-goldLine"></span>
+        <span class="font-serif text-xl sm:text-3xl font-semibold">
+          <span class="royal-gold-gradient">Chi. La. Sow. Korru Jyothsna &amp; Chi. Govindu Prashanth Reddy</span>
+        </span>
+        <span class="h-px w-8 sm:w-12 bg-goldLine"></span>
+      </div>
+
+      <div class="mt-8">
+        <button
+          type="button"
+          id="footer-whatsapp-btn"
+          class="btn-modern inline-flex items-center gap-2 rounded-full border border-goldLine bg-white/90 px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-forest hover:bg-forest hover:text-pearl hover:border-forest shadow-sm"
+        >
+          <svg class="w-4 h-4 text-goldRoyal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+          </svg>
+          <span>Share Invitation on WhatsApp</span>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =========================================================
+       FLOATING GLASSMORPHIC MUSIC PILL (BOTTOM-RIGHT, NON-OVERLAPPING)
+  ========================================================== -->
+  <div class="fixed bottom-5 right-5 z-40">
+    <button
+      type="button"
+      id="music-toggle-btn"
+      aria-label="Toggle Modern Ambient Wedding Music"
+      class="btn-modern rounded-full bg-white/90 backdrop-blur-md border border-goldLine px-4 py-2.5 shadow-glass flex items-center gap-2.5 text-forest hover:border-goldRoyal"
+    >
+      <span id="viz-container" class="flex items-end gap-[2.5px] h-3.5 w-4 justify-center">
+        <span class="viz-bar viz-1 w-[2.5px] h-full rounded-full bg-goldRoyal scale-y-[0.35]"></span>
+        <span class="viz-bar viz-2 w-[2.5px] h-full rounded-full bg-goldRoyal scale-y-[0.75]"></span>
+        <span class="viz-bar viz-3 w-[2.5px] h-full rounded-full bg-goldRoyal scale-y-[0.45]"></span>
+        <span class="viz-bar viz-4 w-[2.5px] h-full rounded-full bg-goldRoyal scale-y-[0.65]"></span>
+      </span>
+      <span id="music-status-text" class="text-[11px] font-semibold uppercase tracking-[0.16em] text-forest">
+        Play Music
+      </span>
+    </button>
+  </div>
+
+  <!-- =========================================================
+       TOAST FEEDBACK BANNER
+  ========================================================== -->
+  <div id="toast-banner" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-300">
+    <div class="rounded-full bg-forest text-pearl px-5 py-2.5 text-xs font-medium tracking-wide shadow-lg border border-goldLine flex items-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-champagne"></span>
+      <span id="toast-text">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: CURTAIN DOORS, POLYPHONIC AMBIENT PIANO + STRING PAD + FLUTE/CHIME SYNTH, COUNTDOWN, .ICS & RSVP
+  ========================================================== -->
+  <script>
+    // ---------------------------------------------------------
+    // 1. Toast Notification Helper
+    // ---------------------------------------------------------
+    let toastTimer = null;
+    function showToast(message) {
+      const banner = document.getElementById('toast-banner');
+      const text = document.getElementById('toast-text');
+      if (!banner || !text) return;
+      text.textContent = message;
+      banner.classList.remove('opacity-0', 'translate-y-2');
+      banner.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.remove('opacity-100', 'translate-y-0');
+        banner.classList.add('opacity-0', 'translate-y-2');
+      }, 2600);
+    }
+
+    // ---------------------------------------------------------
+    // 2. Upgraded Polyphonic Modern-Classical Wedding Synthesizer
+    //    - Warm Stereo-Detuned String Pad (F Major / D Pentatonic Lush Voicings)
+    //    - Acoustic Felt-Piano Arpeggio Voice
+    //    - Soft Expressive Indian Bamboo Flute (Bansuri) & Crystalline Chime Voice
+    // ---------------------------------------------------------
+    let audioCtx = null;
+    let masterGain = null;
+    let isPlaying = false;
+    let stepTimer = null;
+    let stepIndex = 0;
+
+    const musicBtn = document.getElementById('music-toggle-btn');
+    const vizContainer = document.getElementById('viz-container');
+    const musicStatusText = document.getElementById('music-status-text');
+
+    function syncMusicUI(playing) {
+      if (!musicBtn || !vizContainer || !musicStatusText) return;
+      if (playing) {
+        vizContainer.classList.add('is-playing');
+        musicStatusText.textContent = 'Music On';
+        musicBtn.classList.add('border-goldRoyal');
+      } else {
+        vizContainer.classList.remove('is-playing');
+        musicStatusText.textContent = 'Play Music';
+        musicBtn.classList.remove('border-goldRoyal');
+      }
+    }
+
+    function initPolyphonicEngine() {
+      if (audioCtx) return;
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContextClass) return;
+
+      audioCtx = new AudioContextClass();
+      masterGain = audioCtx.createGain();
+      masterGain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+      masterGain.connect(audioCtx.destination);
+    }
+
+    // Warm Lush String Pad Chord Swell
+    function triggerStringPadChord(freqs, durationSec) {
+      if (!audioCtx || !masterGain || !isPlaying) return;
+      const now = audioCtx.currentTime;
+
+      freqs.forEach((freq, idx) => {
+        const oscA = audioCtx.createOscillator();
+        const oscB = audioCtx.createOscillator();
+        const filter = audioCtx.createBiquadFilter();
+        const padGain = audioCtx.createGain();
+
+        oscA.type = 'sine';
+        oscA.frequency.setValueAtTime(freq, now);
+
+        oscB.type = 'triangle';
+        oscB.frequency.setValueAtTime(freq * 1.0025, now); // Subtle warm chorus detune
+
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(520, now);
+
+        const peak = idx === 0 ? 0.032 : 0.022;
+        padGain.gain.setValueAtTime(0.0001, now);
+        padGain.gain.linearRampToValueAtTime(peak, now + 1.1);
+        padGain.gain.setValueAtTime(peak, now + durationSec - 1.2);
+        padGain.gain.exponentialRampToValueAtTime(0.0001, now + durationSec);
+
+        oscA.connect(filter);
+        oscB.connect(filter);
+        filter.connect(padGain);
+        padGain.connect(masterGain);
+
+        oscA.start(now);
+        oscB.start(now);
+        oscA.stop(now + durationSec + 0.05);
+        oscB.stop(now + durationSec + 0.05);
+      });
+    }
+
+    // Soft Romantic Acoustic Felt-Piano Note
+    function triggerPianoNote(freq, velocity) {
+      if (!audioCtx || !masterGain || !isPlaying) return;
+      const now = audioCtx.currentTime;
+      const decay = 2.8;
+
+      const oscFundamental = audioCtx.createOscillator();
+      const oscOvertone = audioCtx.createOscillator();
+      const filter = audioCtx.createBiquadFilter();
+      const env = audioCtx.createGain();
+      const overtoneGain = audioCtx.createGain();
+
+      oscFundamental.type = 'triangle';
+      oscFundamental.frequency.setValueAtTime(freq, now);
+
+      oscOvertone.type = 'sine';
+      oscOvertone.frequency.setValueAtTime(freq * 2, now);
+      overtoneGain.gain.setValueAtTime(0.14, now);
+
+      filter.type = 'lowpass';
+      filter.frequency.setValueAtTime(1350, now);
+      filter.frequency.exponentialRampToValueAtTime(320, now + decay);
+
+      env.gain.setValueAtTime(0.0001, now);
+      env.gain.linearRampToValueAtTime(velocity, now + 0.03);
+      env.gain.exponentialRampToValueAtTime(0.0001, now + decay);
+
+      oscFundamental.connect(filter);
+      oscOvertone.connect(overtoneGain);
+      overtoneGain.connect(filter);
+      filter.connect(env);
+      env.connect(masterGain);
+
+      oscFundamental.start(now);
+      oscOvertone.start(now);
+      oscFundamental.stop(now + decay + 0.05);
+      oscOvertone.stop(now + decay + 0.05);
+    }
+
+    // Expressive Soft Indian Flute (Bansuri) & Crystalline Bell Accent
+    function triggerFluteAndChime(freq, withBell) {
+      if (!audioCtx || !masterGain || !isPlaying) return;
+      const now = audioCtx.currentTime;
+      const duration = 2.3;
+
+      const fluteOsc = audioCtx.createOscillator();
+      const vibrato = audioCtx.createOscillator();
+      const vibratoGain = audioCtx.createGain();
+      const fluteGain = audioCtx.createGain();
+
+      fluteOsc.type = 'sine';
+      fluteOsc.frequency.setValueAtTime(freq, now);
+
+      // Gentle expressive vibrato
+      vibrato.type = 'sine';
+      vibrato.frequency.setValueAtTime(4.8, now);
+      vibratoGain.gain.setValueAtTime(2.5, now);
+      vibrato.connect(vibratoGain);
+      vibratoGain.connect(fluteOsc.frequency);
+
+      fluteGain.gain.setValueAtTime(0.0001, now);
+      fluteGain.gain.linearRampToValueAtTime(0.055, now + 0.28);
+      fluteGain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+      fluteOsc.connect(fluteGain);
+      fluteGain.connect(masterGain);
+
+      fluteOsc.start(now);
+      vibrato.start(now);
+      fluteOsc.stop(now + duration + 0.05);
+      vibrato.stop(now + duration + 0.05);
+
+      if (withBell) {
+        const bellOsc = audioCtx.createOscillator();
+        const bellGain = audioCtx.createGain();
+        bellOsc.type = 'sine';
+        bellOsc.frequency.setValueAtTime(freq * 2, now);
+        bellGain.gain.setValueAtTime(0.0001, now);
+        bellGain.gain.linearRampToValueAtTime(0.02, now + 0.015);
+        bellGain.gain.exponentialRampToValueAtTime(0.0001, now + 1.9);
+        bellOsc.connect(bellGain);
+        bellGain.connect(masterGain);
+        bellOsc.start(now);
+        bellOsc.stop(now + 1.95);
+      }
+    }
+
+    function startModernWeddingScore() {
+      stopModernWeddingScore();
+
+      // 4-Bar Romantic Major/Pentatonic Progression in D Major / Raga Mohanam:
+      // Bar 0: Dmaj9  | Bar 1: Bm7 | Bar 2: Gmaj9 | Bar 3: Asus4 -> A
+      const progression = [
+        {
+          pad: [146.83, 220.00, 293.66, 369.99], // D3, A3, D4, F#4
+          arp: [293.66, 369.99, 440.00, 587.33], // D4, F#4, A4, D5
+          flute: 587.33, // D5
+          chime: true
+        },
+        {
+          pad: [123.47, 185.00, 246.94, 329.63], // B2, F#3, B3, E4
+          arp: [246.94, 329.63, 369.99, 493.88], // B3, E4, F#4, B4
+          flute: 493.88, // B4
+          chime: false
+        },
+        {
+          pad: [98.00, 196.00, 246.94, 329.63],  // G2, G3, B3, E4
+          arp: [196.00, 293.66, 369.99, 440.00], // G3, D4, F#4, A4
+          flute: 440.00, // A4
+          chime: true
+        },
+        {
+          pad: [110.00, 220.00, 293.66, 329.63], // A2, A3, D4, E4
+          arp: [220.00, 293.66, 329.63, 369.99], // A3, D4, E4, F#4
+          flute: 369.99, // F#4
+          chime: false
+        }
+      ];
+
+      function playNextBeat() {
+        if (!isPlaying) return;
+
+        const barIndex = Math.floor(stepIndex / 4) % progression.length;
+        const beatInBar = stepIndex % 4;
+        const currentBar = progression[barIndex];
+
+        // Trigger warm string pad at start of every 4-beat measure
+        if (beatInBar === 0) {
+          triggerStringPadChord(currentBar.pad, 3.8);
+        }
+
+        // Trigger gentle acoustic piano arpeggio on every beat
+        const pianoFreq = currentBar.arp[beatInBar];
+        triggerPianoNote(pianoFreq, beatInBar === 0 ? 0.085 : 0.062);
+
+        // Trigger soft Indian flute & crystalline chime on beat 2
+        if (beatInBar === 2) {
+          triggerFluteAndChime(currentBar.flute, currentBar.chime);
+        }
+
+        stepIndex++;
+        stepTimer = setTimeout(playNextBeat, 880);
+      }
+
+      playNextBeat();
+    }
+
+    function stopModernWeddingScore() {
+      if (stepTimer) {
+        clearTimeout(stepTimer);
+        stepTimer = null;
+      }
+    }
+
+    function playMusic() {
+      try {
+        initPolyphonicEngine();
+        if (!audioCtx || !masterGain) return;
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        isPlaying = true;
+        masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+        masterGain.gain.setTargetAtTime(0.9, audioCtx.currentTime, 0.45);
+        syncMusicUI(true);
+        startModernWeddingScore();
+      } catch (err) {
+        // Ignore if browser blocks audio
+      }
+    }
+
+    function pauseMusic() {
+      isPlaying = false;
+      stopModernWeddingScore();
+      if (audioCtx && masterGain) {
+        masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+        masterGain.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.25);
+      }
+      syncMusicUI(false);
+    }
+
+    if (musicBtn) {
+      musicBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (isPlaying) {
+          pauseMusic();
+        } else {
+          playMusic();
+        }
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 3. Architectural Dual-Door Opening & IntersectionObserver Reveals
+    // ---------------------------------------------------------
+    let curtainOpened = false;
+
+    function initScrollObserver() {
+      const blocks = document.querySelectorAll('.reveal-block');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        blocks.forEach((el) => observer.observe(el));
+      } else {
+        blocks.forEach((el) => el.classList.add('is-visible'));
+      }
+    }
+
+    function openArchitecturalCurtain(e) {
+      if (e && typeof e.stopPropagation === 'function') {
+        e.stopPropagation();
+      }
+      if (curtainOpened) return;
+      curtainOpened = true;
+
+      const curtain = document.getElementById('architectural-curtain');
+      if (curtain) {
+        curtain.classList.add('is-opening');
+        setTimeout(() => {
+          curtain.style.display = 'none';
+        }, 1200);
+      }
+
+      initScrollObserver();
+      playMusic();
+    }
+
+    const archCurtain = document.getElementById('architectural-curtain');
+    const openCurtainBtn = document.getElementById('open-curtain-btn');
+
+    [archCurtain, openCurtainBtn].forEach((el) => {
+      if (!el) return;
+      el.addEventListener('click', openArchitecturalCurtain);
+      el.addEventListener('touchend', (e) => {
+        e.preventDefault();
+        openArchitecturalCurtain(e);
+      }, { passive: false });
+    });
+
+    if (archCurtain) {
+      archCurtain.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openArchitecturalCurtain(e);
+        }
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 4. Floating Golden Bokeh Particles Canvas (Non-Interactive)
+    // ---------------------------------------------------------
+    (function initBokehCanvas() {
+      const canvas = document.getElementById('bokeh-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let width = 0;
+      let height = 0;
+      let particles = [];
+
+      function resize() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      }
+
+      function populate() {
+        const count = Math.min(26, Math.floor((width * height) / 45000));
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          radius: 3 + Math.random() * 7,
+          vy: -(0.1 + Math.random() * 0.22),
+          vx: (Math.random() - 0.5) * 0.16,
+          alpha: 0.08 + Math.random() * 0.16
+        }));
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, width, height);
+        for (const p of particles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.y < -20) {
+            p.y = height + 20;
+            p.x = Math.random() * width;
+          }
+          if (p.x < -20) p.x = width + 20;
+          if (p.x > width + 20) p.x = -20;
+
+          const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.radius);
+          grad.addColorStop(0, `rgba(197, 155, 82, ${p.alpha})`);
+          grad.addColorStop(1, 'rgba(197, 155, 82, 0)');
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+          ctx.fillStyle = grad;
+          ctx.fill();
+        }
+        requestAnimationFrame(animate);
+      }
+
+      resize();
+      populate();
+      animate();
+
+      window.addEventListener('resize', () => {
+        resize();
+        populate();
+      });
+    })();
+
+    // ---------------------------------------------------------
+    // 5. Live Countdown Timer to 18 December 2026, 5:00 AM IST
+    // ---------------------------------------------------------
+    const muhurthamTimestamp = new Date('2026-12-18T05:00:00+05:30').getTime();
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = Math.max(0, muhurthamTimestamp - now);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // ---------------------------------------------------------
+    // 6. Calendar Invite (.ics) Generator
+    // ---------------------------------------------------------
+    function downloadCalendarEvent(eventType) {
+      let summary, dtStart, dtEnd, description, filename;
+
+      if (eventType === 'reception') {
+        summary = 'Reception: Chi. La. Sow. Korru Jyothsna & Chi. Govindu Prashanth Reddy (Korru Family)';
+        dtStart = '20261217T133000Z'; // 7:00 PM IST
+        dtEnd = '20261217T173000Z';   // 11:00 PM IST
+        description = 'Reception of Chi. La. Sow. Korru Jyothsna & Chi. Govindu Prashanth Reddy at Gokul Kalyana Mandapam, Miniki Village.';
+        filename = 'Korru-Jyothsna-Prashanth-Reception.ics';
+      } else {
+        summary = 'Sumuhurtham: Chi. La. Sow. Korru Jyothsna & Chi. Govindu Prashanth Reddy Wedding';
+        dtStart = '20261217T233000Z'; // 18 Dec 2026, 5:00 AM IST
+        dtEnd = '20261218T003000Z';   // 18 Dec 2026, 6:00 AM IST
+        description = 'Auspicious Sumuhurtham (Vruschika Lagnam) of Chi. La. Sow. Korru Jyothsna & Chi. Govindu Prashanth Reddy. Warmly invited by Smt. Korru Pushpalatha & Sri. Korru Chidananda Reddy.';
+        filename = 'Korru-Jyothsna-Prashanth-Sumuhurtham.ics';
+      }
+
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Korru Family Wedding//Invitation//EN',
+        'BEGIN:VEVENT',
+        `DTSTART:${dtStart}`,
+        `DTEND:${dtEnd}`,
+        `SUMMARY:${summary}`,
+        `DESCRIPTION:${description}`,
+        'LOCATION:Gokul Kalyana Mandapam, Miniki Village, Ramasamudram Mandal, Annamayya Dt.',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      showToast('Calendar invite (.ics) downloaded');
+    }
+
+    // ---------------------------------------------------------
+    // 7. Clipboard Fallback & WhatsApp Share
+    // ---------------------------------------------------------
+    function copyTextFallback(text, feedbackMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(feedbackMsg);
+      } catch (err) {
+        showToast(text);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    document.getElementById('copy-address-btn').addEventListener('click', () => {
+      copyTextFallback(
+        'Gokul Kalyana Mandapam, Miniki Village, Ramasamudram Mandal, Annamayya Dt.',
+        'Venue address copied to clipboard'
+      );
+    });
+
+    document.getElementById('copy-link-btn').addEventListener('click', () => {
+      copyTextFallback(
+        window.location.href,
+        'Invitation link copied to clipboard'
+      );
+    });
+
+    function shareOnWhatsApp() {
+      const inviteUrl = window.location.href;
+      const message = encodeURIComponent(
+        `Srirasthu • Shubhamasthu • Avighnamasthu\n\n` +
+        `*Korru Family Wedding Invitation*\n` +
+        `Smt. Korru Pushpalatha & Sri. Korru Chidananda Reddy cordially invite you to celebrate the wedding of their daughter\n\n` +
+        `*Chi. La. Sow. Korru Jyothsna*\n& *Chi. Govindu Prashanth Reddy*\n\n` +
+        `Reception: Thursday, 17th December 2026 | 7:00 PM onwards\n` +
+        `Sumuhurtham: Friday, 18th December 2026 | 5:00 AM – 6:00 AM (Vruschika Lagnam)\n` +
+        `Venue: Gokul Kalyana Mandapam, Miniki Village, Ramasamudram Mandal, Annamayya Dt.\n\n` +
+        `View Full Digital Invitation & Map:\n${inviteUrl}`
+      );
+      window.open(`https://wa.me/?text=${message}`, '_blank', 'noopener,noreferrer');
+    }
+
+    document.getElementById('whatsapp-share-btn').addEventListener('click', shareOnWhatsApp);
+    document.getElementById('footer-whatsapp-btn').addEventListener('click', shareOnWhatsApp);
+
+    // ---------------------------------------------------------
+    // 8. RSVP & Blessings Wall (Local Storage)
+    // ---------------------------------------------------------
+    const STORAGE_KEY = 'jp_korru_modern_wishes_v1';
+    const defaultWishes = [
+      {
+        name: 'Friends & Colleagues',
+        attendance: 'Attending Both',
+        message: 'Heartiest congratulations Chi. La. Sow. Korru Jyothsna & Chi. Govindu Prashanth Reddy! Wishing you both a lifetime of love, joy, and wonderful memories together.'
+      },
+      {
+        name: 'Priya & Karthik',
+        attendance: 'Attending Reception',
+        message: 'So thrilled for you both! Looking forward to celebrating your special evening with the Korru family.'
+      }
+    ];
+
+    function getWishes() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : defaultWishes;
+      } catch (e) {
+        return defaultWishes;
+      }
+    }
+
+    function saveWishes(list) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderWishes() {
+      const container = document.getElementById('wishes-list');
+      if (!container) return;
+      const wishes = getWishes();
+      container.innerHTML = '';
+
+      wishes.slice(0, 6).forEach((w) => {
+        const card = document.createElement('div');
+        card.className = 'rounded-2xl bg-pearl border border-goldLine p-5 text-left transition-all duration-300';
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="font-serif text-xl font-semibold text-forest">${escapeHtml(w.name)}</span>
+            <span class="rounded-full bg-linen border border-goldLine/70 px-3 py-0.5 text-[10px] uppercase tracking-wider text-forestSoft font-semibold">${escapeHtml(w.attendance)}</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slateMuted leading-relaxed">${escapeHtml(w.message)}</p>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    document.getElementById('wish-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nameInput = document.getElementById('guest-name').value.trim();
+      const attendanceInput = document.getElementById('guest-attendance').value;
+      const msgInput = document.getElementById('guest-message').value.trim();
+
+      if (!nameInput || !msgInput) return;
+
+      const updated = getWishes();
+      updated.unshift({
+        name: nameInput,
+        attendance: attendanceInput,
+        message: msgInput
+      });
+      saveWishes(updated);
+      renderWishes();
+
+      document.getElementById('guest-name').value = '';
+      document.getElementById('guest-message').value = '';
+      showToast('Thank you! Your RSVP & blessing have been saved');
+    });
+
+    renderWishes();
+  </script>
+</body>
+</html>
